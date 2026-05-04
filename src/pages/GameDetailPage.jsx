@@ -62,9 +62,13 @@ export default function GameDetailPage({ gameId, navigate }) {
       sectionLabel: "Screenshot",
     }));
   
-  
-  
-    const allImages = [...screenshotImages];
+   const environmentalImages = (detail.environmental || []).map((item, idx) => ({
+    image: item.image,
+    label: item.label,
+    figureNumber: (detail.screenshots?.length || 0) + idx + 1,
+    sectionLabel: "Environmental Design",
+  }));
+    const allImages = [...screenshotImages, ...environmentalImages];
     const currentItem = lightbox ? lightbox.images[lightbox.index] : null;
   
     let sectionIdx = 0;
@@ -108,7 +112,31 @@ export default function GameDetailPage({ gameId, navigate }) {
             </section>
           )}
   
-          
+            {/* ── ENVIRONMENTAL DESIGN ── */}
+          {environmentalImages.length > 0 && (
+            <section className="detail-section">
+              <div className="section-label-row">
+                <span className="section-eyebrow">{nextSection()}</span>
+                <p className="detail-section-title">Environmental Design Screenshots</p>
+              </div>
+              <div className="screenshots-grid">
+                {environmentalImages.map((item, idx) => (
+                  <div
+                    className="screenshot-box"
+                    key={idx}
+                    onClick={() => openLightbox(allImages, screenshotImages.length + idx)}
+                    role="button"
+                    tabIndex={0}
+                    onKeyDown={(e) => e.key === "Enter" && openLightbox(allImages, screenshotImages.length + idx)}
+                  >
+                    <img src={item.image} alt={item.label} />
+                    <span>FIGURE {item.figureNumber}: {item.label}</span>
+                    <div className="screenshot-hover-hint">🔍 View</div>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
   
           {/* ── PROJECT OVERVIEW ── */}
           {detail.executiveSummary && (
@@ -154,14 +182,14 @@ export default function GameDetailPage({ gameId, navigate }) {
                   </ul>
                 </div>
               )}
-              {detail.userFlow && (
+              {detail.feedbackMechanisms && detail.feedbackMechanisms.length > 0 && (
                 <div className="user-flow-block">
-                  <h4 className="overview-col-heading">User Flow</h4>
+                  <h4 className="overview-col-heading">Feedback Mechanisms</h4>
                   <ul className="user-flow-list">
-                    {detail.userFlow.map((s, i) => (
+                    {detail.feedbackMechanisms.map((s, i) => (
                       <li key={i}>
                         <span className="list-bullet">—</span>
-                        {s}
+                        {typeof s === "string" ? s : <><strong>{s.title}:</strong> {s.description}</>}
                       </li>
                     ))}
                   </ul>
@@ -230,11 +258,32 @@ export default function GameDetailPage({ gameId, navigate }) {
               </div>
             </section>
           )}
+
+          
+          {/* ── Environmental Desgn Breakdown ── */}
+          {detail.environment && detail.environment.length > 0 && (
+            <section className="detail-section">
+              <div className="section-label-row">
+                <span className="section-eyebrow">{nextSection()}</span>
+                <p className="detail-section-title">Environmental Design Breakdown</p>
+              </div>
+  
+              <div className="features-grid">
+                {detail.environment.map((feature, i) => (
+                  <div className="feature-card" key={i}>
+                    <span className="feature-number">{String(i + 1).padStart(2, "0")}</span>
+                    <h3 className="feature-card-title">{feature.title}</h3>
+                    <p className="feature-card-body">{feature.description}</p>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
   
           {/* ── CTA BUTTONS ── */}
           <div className="detail-links">
-            {gameui.links?.gameui && (
-              <a href={gameui.links.gameui} target="_blank" rel="noreferrer">
+            {gameui.links?.game && (
+              <a href={gameui.links.game} target="_blank" rel="noreferrer">
                 <button className="btn-view">Game</button>
               </a>
             )}

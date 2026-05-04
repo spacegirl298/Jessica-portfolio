@@ -121,10 +121,41 @@ import MedNotificationM from "../assets/NowMed/MedNotificationM.png";
 import MedDelayM from "../assets/NowMed/MedDelayM.png";
 
 //Broken Bonds
-import BBComplete from "../assets/Broken Bonds/BBComplete.PNG";
-import BBController from "../assets/Broken Bonds/BBController.png";
-import BBKeyboard from "../assets/Broken Bonds/BBKeyboard.png";
 import BrokenBonds from "../assets/Broken Bonds/BrokenBonds.png";
+
+//BB UI Design 
+import BBHome from "../assets/Broken Bonds/UIDesign//BBHome.png";
+import BBTitle from "../assets/Broken Bonds/UIDesign/BBTitle.png";
+import BBKeyboard from "../assets/Broken Bonds/UIDesign/BBKeyboard.png";
+import BBController from "../assets/Broken Bonds/UIDesign/BBController.png";
+import BBCredits from "../assets/Broken Bonds/UIDesign/BBCredits.png";
+import BBIntroduction from "../assets/Broken Bonds/UIDesign/BBIntroduction.png";
+import BBPhone from "../assets/Broken Bonds/UIDesign/BBPhone.png";
+import BBNote from "../assets/Broken Bonds/UIDesign/BBNote.png";
+import BBPuzzle from "../assets/Broken Bonds/UIDesign/BBPuzzle.png";
+import BBInteract from "../assets/Broken Bonds/UIDesign/BBInteract.png";
+import BBCode from "../assets/Broken Bonds/UIDesign/BBCode.png";
+import BBPasswordReveal from "../assets/Broken Bonds/UIDesign/BBPasswordReveal.png";
+import BBBearNarrative from "../assets/Broken Bonds/UIDesign/BBBearNarrative.png";
+import BBPause from "../assets/Broken Bonds/UIDesign/BBPause.png";
+import BBInventory from "../assets/Broken Bonds/UIDesign/BBInventory.png";
+import BBInventoryActive from "../assets/Broken Bonds/UIDesign/BBInventoryActive.png";
+import BBComplete from "../assets/Broken Bonds/UIDesign/BBComplete.png";
+
+//BB Environmental Design
+import BBCIntro from "../assets/Broken Bonds/EnvironmentDesign/BBIntro.png";
+import BBCRooms from "../assets/Broken Bonds/EnvironmentDesign/BBCRoom.png";
+import BBCBed from "../assets/Broken Bonds/EnvironmentDesign/BBCBed.png";
+import BBCDesks from "../assets/Broken Bonds/EnvironmentDesign/BBCDesk.png";
+import BBCMagazine from "../assets/Broken Bonds/EnvironmentDesign/BBCMagazine.png";
+import BBCPhoto from "../assets/Broken Bonds/EnvironmentDesign/BBCPhoto.png";
+import BBCTrash from "../assets/Broken Bonds/EnvironmentDesign/BBCTrash.png";
+import BBFoyer from "../assets/Broken Bonds/EnvironmentDesign/BBFoyer.png";
+import BBARoom from "../assets/Broken Bonds/EnvironmentDesign/BBARoom.png";
+import BBABears from "../assets/Broken Bonds/EnvironmentDesign/BBABears.png";
+import BBACertificate from "../assets/Broken Bonds/EnvironmentDesign/BBACertificate.png";
+import BBAPhoto from "../assets/Broken Bonds/EnvironmentDesign/BBAPhoto.png";
+import BBABox from "../assets/Broken Bonds/EnvironmentDesign/BBABox.png";
 
 //Colour Chase
 import CCBg from "../assets/ColourChase/CCBg.PNG";
@@ -675,24 +706,177 @@ export const gameUIs = [
     },
    detail:{
     screenshots: [
-      { label: "Main Menu", image: BBComplete },
-      { label: "Controller UI", image: BBController },
-      { label: "Keyboard UI", image: BBKeyboard },
-      { label: "Broken Bonds Scene", image: BrokenBonds },
+      { label: "Home Screen", image: BBHome},
+      { label: "Title Screen", image: BBTitle},
+      { label: "Keyboard UI", image: BBKeyboard},
+      { label: "Controller UI", image: BBController},
+      { label: "Credits UI", image: BBCredits},
+      { label: "Introduction UI", image: BBIntroduction},
+      { label: "Phone UI", image: BBPhone},
+      { label: "Note UI", image: BBNote},
+      { label: "Weight Puzzle UI", image: BBPuzzle},
+      { label: "Push Books Tutorial", image: BBInteract},
+      { label: "Passcode UI", image: BBCode},
+      { label: "Passcode on Rhumba", image: BBPasswordReveal},
+      { label: "Bear Narrative UI", image: BBBearNarrative},
+      { label: "Inventory UI", image: BBInventory},
+      { label: "Collected Object in Inventory", image: BBInventoryActive},
+      { label: "Mission Complete UI", image: BBComplete},
+    ],
+     environmental: [
+      { label: "Player Introduction to Level", image: BBCIntro},
+      { label: "Cyrus Room", image: BBCRooms},
+      { label: "Cyrus Room details", image: BBCBed},
+      { label: "Cyrus's Desk", image: BBCDesks},
+      { label: "Magazine in Cyrus Room", image: BBCMagazine},
+      { label: "Sibling Photo in Cyrus Room", image: BBCPhoto},
+      { label: "Trash in Cyrus's Room", image: BBCTrash},
+      { label: "Foyer Layout", image: BBFoyer},
+      { label: "Apollo Room", image: BBARoom},
+      { label: "Bears in Apollo's room", image: BBABears},
+      { label: "Bear Certification in Apollo's Room", image: BBACertificate},
+      { label: "Sibling Photo in Apollo's Room", image: BBAPhoto},
+      { label: "PJ's box in Apollo's Room", image: BBABox},
     ],
     details: [
-      "Role: UI Designer",
-      "Project Type: 3D Narrative Game (Complete)",
+      "Role: UI Designer, Level Designer, Environmental Design, Asset Creation (3D models)",
+      "Project Type: 3D Narrative, Puzzle-Solving Game (Complete)",
+      "Development Platform: Unity",
+      "UI Design Software: Procreate",
+      "Assets Software: Blender",
     ],
     executiveSummary:
-    "",
-    keySections: [],
-
-    userFlow: [],
-    playerBackground:[],
-    goals:[],
-    mood:[],
-    features:[],
+      "Broken Bonds is a 3D interactive narrative game where players take on the role of a once-beloved teddy bear, torn away from their rightful owner by a troubled brother and locked inside a room that feels more like a prison. Users must navigate through the rooms, read memories and clues, and solve environmental puzzles to find their way out and return home. But once the teddy bear is back home, they must still mend their broken arm.",
+    keySections: [
+      "Home Screen — introduction to the game",
+      "Title Screen — selection to play, view controls and credits, or quit",
+      "Controls — keyboard and controller visualisations",
+      "Credits Screen — recognition of all people involved",
+      "Introduction UI — introduction text to the game",
+      "Interactive — phone screen, note screen, and weight puzzle",
+      "Tutorial — teaching players how to move books",
+      "Passcode — interactive passcode screen and password reveal on the rhumba",
+      "Bear UI — spoken words from the bear",
+      "Pause Screen — restart, resume, or quit options",
+      "Inventory Screen — inventory of all items needed to mend the bear's arm",
+      "Mission Complete — confirmation that the user has completed the game",
+    ],
+    feedbackMechanisms: [
+      {
+        title: "UI",
+        description:
+          "Every button is highlighted with a dark blue to show which button the user is hovering over or can select. The button's usual state is turquoise, indicating it is not selected. Visualisation is an important element of UI design — showing the user which button they are on helps them navigate easily.",
+      },
+      {
+        title: "Tutorialisation",
+        description:
+          "When users come into close proximity of certain objects, a UI screen with details tells the user what to do (e.g., push books, or press F to interact). Players learn best through interactive tutorialisation rather than a simple list of instructions. Tutorialisation during gameplay helps learners understand mechanics in an interactive way.",
+      },
+      {
+        title: "Particle Effects",
+        description:
+          "When users perform a certain task, a particle effect activates. For example, when the user jumps on the detonator to open the treasure box, an explosion particle effect activates. When users collect items such as keys or objects to mend the arm, a sparkle particle effect activates. This helps users visualise the effect of their actions.",
+      },
+      {
+        title: "Sound",
+        description:
+          "Sound effects are used so users can hear the results of their actions. Jumping triggers a squeaky toy sound, immersing users as they hear the type of character they are. Opening the treasure box with an explosion produces an explosion sound to match the visual. Collecting items triggers a sparkle sound. Opening doors creates a squeaky door noise, signalling the door has been opened. The rhumba makes a noise that users can hear before they enter the foyer, alerting them to what lies ahead. When users turn off the machine, the noise stops.",
+      },
+    ],
+    playerBackground:
+      "Users are entering a game they know nothing about, so the game must fully immerse them in this new world. This should be achieved through environmental design and UI design. Users need to be taught how to navigate the game without being directly told, so that they maintain agency within the gameplay.",
+    goals: [
+      "Immerse the player into the game world",
+      "Help users easily navigate the world",
+      "Help users easily navigate the UI",
+      "Play into the narrative theme without overwhelming users with too much information",
+    ],
+    mood:
+      "A dark narrative game with a melancholic, hand-crafted aesthetic. The UI uses stitched textures, aged paper tones, and a limited palette to reinforce the emotional weight of the story. Every element was designed to feel worn and loved, mirroring the protagonist's own journey.",
+    features: [
+      {
+        title: "Home Screen",
+        description:
+          "The home screen introduces the player to the game world. It features the game's title and a book that serves as an introduction to the narrative — a broken relationship between two siblings. Cyrus's page shows him as a troubled teen who does not like his brother. Apollo's page showcases his love for his brother and teddy bears through an image of the two siblings and a picture of his favourite teddy bear, PJ — the role the player takes on. Direct instructions ('press any button to start') help the user navigate the UI.",
+      },
+      {
+        title: "Title Screen",
+        description:
+          "The title screen shows PJ (the player) staring into a mirror in a dark room with flashing blue lights — an introduction to the world the user is about to enter. Buttons labelled Play, Options, Credits, and Quit are designed to look like patches, an easter egg hinting that users will need to stitch themselves up. Users can navigate the buttons using the up/down arrows or by clicking with their mouse.",
+      },
+      {
+        title: "Controls",
+        description:
+          "The keyboard screen shows users all their controls if using a keyboard, displaying a keyboard and mouse with direct labels for each key and its function. The controller screen shows all controls if using a controller, using a different colour from the keyboard screen to visually indicate a different page while remaining consistent with the game's palette. Both screens feature stitches around the UI as an easter egg referencing the need to stitch up — an element that appears across all UI for consistency.",
+      },
+      {
+        title: "Introduction UI",
+        description:
+          "A pop-up screen displaying text that users can read. It includes an image of PJ (the player) to show who the text is coming from. The text reads 'Where… Where am I?' — communicating that the character the player has taken on is unaware of their surroundings. The UI uses a light brown colour to stand out and remain readable against the dark background of the level.",
+      },
+      {
+        title: "Phone Screen",
+        description:
+          "When users approach a phone sitting on a table, a pop-up screen enlarges the text messages so users can read the information. The texts show conversations between Apollo and Cyrus. The phone belongs to Cyrus, so the messages he receives are from Apollo, who is asking for his teddy bear PJ back — communicating to the player that the bear was kidnapped and locked in this room.",
+      },
+      {
+        title: "Note Screen",
+        description:
+          "Notes on Cyrus's walls can be interacted with to pop up on screen, ensuring users can read all the information. The wrinkled page conveys his messiness, and the handwritten text shows that Cyrus wrote these notes. They contain confessions of his hatred for his brother, his troubled feelings, and a personal view of Cyrus's thought process.",
+      },
+      {
+        title: "Weight Puzzle",
+        description:
+          "When users are in close proximity to the scale in Apollo's room, a UI element pops up stating the weight required to complete the puzzle and the current weight on the scale. Users need to figure out how to solve the puzzle; this serves as a hint. The text uses a different font from the usual UI font to resemble text typically seen on a scale.",
+      },
+      {
+        title: "Tutorial",
+        description:
+          "On interactive elements in the game, users are taught how to interact via pop-up instructions — teaching the player how to play. The text is written in white, sometimes with a blue background, contrasting with the dark background.",
+      },
+      {
+        title: "Passcode",
+        description:
+          "Users approach a passcode panel they must interact with to open Apollo's room — showing that Apollo locks his room to keep it safe from his brother. When users interact with the element, a pop-up screen opens allowing them to enter the code they have found. The passcode is written on top of the rhumba, which the player must find; it is not directly told to the user — they need to look around to discover it.",
+      },
+      {
+        title: "Bear UI",
+        description:
+          "An AI bear interacts with the player to advance the narrative. The bear explains that Cyrus stealing Apollo's toys is something he does, and teaches the player that they need to find objects to fix their arm.",
+      },
+      {
+        title: "Pause Screen",
+        description:
+          "The pause screen allows users to take a break from the game and provides options to restart, resume, or exit the game.",
+      },
+      {
+        title: "Inventory Screen",
+        description:
+          "The inventory screen is designed as a book and showcases all the items the user must collect. Text reads that these are the items needed to repair the bear's arm. Items not yet collected are shown as outlines. Once players collect an item, the inventory automatically updates, replacing the outline with an image of the collected item — visually showing the player which items they still need and which they have already collected.",
+      },
+      {
+        title: "Mission Complete",
+        description:
+          "Screen stating that the user has completed the game. An image of Apollo with a teddy bear shows that PJ has been reunited with their rightful owner.",
+      },
+    ],
+    environment: [
+      {
+        title: "Cyrus's Room",
+        description:
+          "With Cyrus's room, the goal was to convey a troubled teen. The player first enters the room and sees themselves in a mirror, allowing them to view their teddy bear body and notice that their arm is ripped. Players observe a messy room with pizza boxes scattered, papers tossed everywhere, an unmade bed, and a destroyed teddy bear on the floor. The room has a dark aesthetic — dark blue walls with glitching lights. Scandalous posters and magazines are placed around. Players can view the desk, which reveals notes Cyrus has written about his issues and his dislike for his brother. A phone on the desk shows Apollo trying to contact him, asking about his teddy bear, PJ. On the bedside table, there is an image of Apollo and Cyrus; Cyrus has scratched out Apollo's eyes, showcasing his dislike for his brother and reinforcing this theme throughout the room.",
+      },
+      {
+        title: "Foyer",
+        description:
+          "The foyer is neatly designed, with a rhumba cleaning the space. This creates an immediate contrast from the room the player just exited, communicating that they are now in a safer space.",
+      },
+      {
+        title: "Apollo's Room",
+        description:
+          "Once players enter Apollo's room, they see a neat space with many activities Apollo is interested in: teddy bear collection, gym, and medicine. This is shown through a collection of teddy bears lying around, bears displayed in glass boxes, weights and a scale in the corner, and medical posters communicating his interest in medicine. The room has a much lighter feel than Cyrus's, creating a juxtaposition between the two siblings. The room features a light green look with bright colours and neat displays. Apollo has an image of the two siblings — the exact same one Cyrus has in his room — but it is neatly and undamaged on his post-it board, placed above his desk so he can view it while working, showing his appreciation for his brother. The box on top of his desk indicates that PJ was his first teddy bear, explaining why he was so upset in the text messages to his brother.",
+      },
+    ],
   },
   },
 
@@ -710,6 +894,35 @@ export const gameUIs = [
       { label: "Room Scene", image: CCRoom },
       { label: "Game Logo", image: ColourChase },
     ],
+     environmental: [
+      { label: "Player Introduction to Level", image: BBCIntro},
+      { label: "Cyrus Room", image: BBCRooms},
+      { label: "Cyrus Room details", BBCBed},
+      { label: "Cyrus's Desk", BBCDesks},
+      { label: "Magazine in Cyrus Room", image: BBCMagazine},
+      { label: "Sibling Photo in Cyrus Room", image: BBCPhoto},
+      { label: "Trash in Cyrus's Room", image: BBCTrash},
+      { label: "Foyer Layout", image: BBFoyer},
+      { label: "Apollo Room", image: BBARoom},
+      { label: "Bears in Apollo's room", image: BBABears},
+      { label: "Bear Certification in Apollo's Room", image: BBACertificate},
+      { label: "Sibling Photo in Apollo's Room", image: BBAPhoto},
+      { label: "PJ's box in Apollo's Room", image: BBABox},
+    ],
+    details: [
+      "Role: UI Designer",
+      "Project Type: 3D Narrative Game (Complete)",
+    ],
+    executiveSummary:
+    "",
+    keySections: [],
+
+    feedbackMechanisms: [],
+    playerBackground:[],
+    goals:[],
+    mood:[],
+    features:[],
+    environment: [],
   },
 
   {
@@ -726,6 +939,35 @@ export const gameUIs = [
       { label: "Door Scene", image: BrbDoor },
       { label: "Main Screen", image: BoredomBusters },
     ],
+     environmental: [
+      { label: "Player Introduction to Level", image: BBCIntro},
+      { label: "Cyrus Room", image: BBCRooms},
+      { label: "Cyrus Room details", BBCBed},
+      { label: "Cyrus's Desk", BBCDesks},
+      { label: "Magazine in Cyrus Room", image: BBCMagazine},
+      { label: "Sibling Photo in Cyrus Room", image: BBCPhoto},
+      { label: "Trash in Cyrus's Room", image: BBCTrash},
+      { label: "Foyer Layout", image: BBFoyer},
+      { label: "Apollo Room", image: BBARoom},
+      { label: "Bears in Apollo's room", image: BBABears},
+      { label: "Bear Certification in Apollo's Room", image: BBACertificate},
+      { label: "Sibling Photo in Apollo's Room", image: BBAPhoto},
+      { label: "PJ's box in Apollo's Room", image: BBABox},
+    ],
+    details: [
+      "Role: UI Designer",
+      "Project Type: 3D Narrative Game (Complete)",
+    ],
+    executiveSummary:
+    "",
+    keySections: [],
+
+    feedbackMechanisms: [],
+    playerBackground:[],
+    goals:[],
+    mood:[],
+    features:[],
+    environment: [],
   },
 
   {
@@ -742,6 +984,35 @@ export const gameUIs = [
       { label: "Pause Menu", image: NMPause },
       { label: "Game Logo", image: NightMovers },
     ],
+     environmental: [
+      { label: "Player Introduction to Level", image: BBCIntro},
+      { label: "Cyrus Room", image: BBCRooms},
+      { label: "Cyrus Room details", BBCBed},
+      { label: "Cyrus's Desk", BBCDesks},
+      { label: "Magazine in Cyrus Room", image: BBCMagazine},
+      { label: "Sibling Photo in Cyrus Room", image: BBCPhoto},
+      { label: "Trash in Cyrus's Room", image: BBCTrash},
+      { label: "Foyer Layout", image: BBFoyer},
+      { label: "Apollo Room", image: BBARoom},
+      { label: "Bears in Apollo's room", image: BBABears},
+      { label: "Bear Certification in Apollo's Room", image: BBACertificate},
+      { label: "Sibling Photo in Apollo's Room", image: BBAPhoto},
+      { label: "PJ's box in Apollo's Room", image: BBABox},
+    ],
+    details: [
+      "Role: UI Designer",
+      "Project Type: 3D Narrative Game (Complete)",
+    ],
+    executiveSummary:
+    "",
+    keySections: [],
+
+    feedbackMechanisms: [],
+    playerBackground:[],
+    goals:[],
+    mood:[],
+    features:[],
+    environment: [],
   },
 
   {
@@ -758,6 +1029,35 @@ export const gameUIs = [
       { label: "End Screen", image: SPEnd },
       { label: "Game Logo", image: SirPenguin },
     ],
+     environmental: [
+      { label: "Player Introduction to Level", image: BBCIntro},
+      { label: "Cyrus Room", image: BBCRooms},
+      { label: "Cyrus Room details", BBCBed},
+      { label: "Cyrus's Desk", BBCDesks},
+      { label: "Magazine in Cyrus Room", image: BBCMagazine},
+      { label: "Sibling Photo in Cyrus Room", image: BBCPhoto},
+      { label: "Trash in Cyrus's Room", image: BBCTrash},
+      { label: "Foyer Layout", image: BBFoyer},
+      { label: "Apollo Room", image: BBARoom},
+      { label: "Bears in Apollo's room", image: BBABears},
+      { label: "Bear Certification in Apollo's Room", image: BBACertificate},
+      { label: "Sibling Photo in Apollo's Room", image: BBAPhoto},
+      { label: "PJ's box in Apollo's Room", image: BBABox},
+    ],
+    details: [
+      "Role: UI Designer",
+      "Project Type: 3D Narrative Game (Complete)",
+    ],
+    executiveSummary:
+    "",
+    keySections: [],
+
+    feedbackMechanisms: [],
+    playerBackground:[],
+    goals:[],
+    mood:[],
+    features:[],
+    environment: [],
   },
 ];
 
