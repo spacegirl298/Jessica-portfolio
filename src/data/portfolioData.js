@@ -121,7 +121,14 @@ import MedNotificationM from "../assets/NowMed/MedNotificationM.png";
 import MedDelayM from "../assets/NowMed/MedDelayM.png";
 
 //Broken Bonds
-import BrokenBonds from "../assets/Broken Bonds/BrokenBonds.png";
+import BrBHome from "../assets/BoredomBuster/BrBHome.png";
+import BrBActivity from "../assets/BoredomBuster/BrBActivity.png";
+import BrBDoors from "../assets/BoredomBuster/BrBDoors.png";
+import BrBAmount from "../assets/BoredomBuster/BrBAmount.png";
+import BrBOAlone from "../assets/BoredomBuster/BrBOAlone.png";
+import BrBOPeople from "../assets/BoredomBuster/BrBOPeople.png";
+import BrBIAlone from "../assets/BoredomBuster/BrBIAlone.png";
+import BrBIPeople from "../assets/BoredomBuster/BrBIPeople.png";
 
 //BB UI Design 
 import BBHome from "../assets/Broken Bonds/UIDesign//BBHome.png";
@@ -165,9 +172,6 @@ import ColourChase from "../assets/ColourChase/ColourChase.png";
 
 //Boredom Buster
 import BoredomBusters from "../assets/BoredomBuster/BoredomBusters.PNG";
-import BrbActivity from "../assets/BoredomBuster/BrbActivity.jpeg";
-import BrBBack from "../assets/BoredomBuster/BrBBack.PNG";
-import BrbDoor from "../assets/BoredomBuster/BrbDoor.jpeg";
 
 //Night Movers
 import NightMovers from "../assets/NightMovers/NightMovers.PNG";
@@ -934,26 +938,16 @@ export const gameUIs = [
       "Bright, friendly UI designed around accessibility for young readers. Rounded shapes, chunky icons, and a cheerful palette keep the experience welcoming and safe. Typography choices prioritise legibility for early readers.",
 
     screenshots: [
-      { label: "Activity Screen", image: BrbActivity },
-      { label: "Background", image: BrBBack },
-      { label: "Door Scene", image: BrbDoor },
-      { label: "Main Screen", image: BoredomBusters },
+      { label: "Home Page", image: BrBHome},
+      { label: "Selecting a Fun Activity", image: BrBActivity},
+      { label: "Selecting Location Type", image: BrBDoors},
+      { label: "Selecting Solo or Group", image: BrBAmount},
+      { label: "Alone Indoor Activities", image: BrBIAlone},
+      { label: "Group Indoor Activities", image: BrBIPeople},
+      { label: "Alone Outdoor Activities", image: BrBOAlone},
+      { label: "Group Outdoor Activities", image: BrBOPeople},
     ],
-     environmental: [
-      { label: "Player Introduction to Level", image: BBCIntro},
-      { label: "Cyrus Room", image: BBCRooms},
-      { label: "Cyrus Room details", BBCBed},
-      { label: "Cyrus's Desk", BBCDesks},
-      { label: "Magazine in Cyrus Room", image: BBCMagazine},
-      { label: "Sibling Photo in Cyrus Room", image: BBCPhoto},
-      { label: "Trash in Cyrus's Room", image: BBCTrash},
-      { label: "Foyer Layout", image: BBFoyer},
-      { label: "Apollo Room", image: BBARoom},
-      { label: "Bears in Apollo's room", image: BBABears},
-      { label: "Bear Certification in Apollo's Room", image: BBACertificate},
-      { label: "Sibling Photo in Apollo's Room", image: BBAPhoto},
-      { label: "PJ's box in Apollo's Room", image: BBABox},
-    ],
+   
     details: [
       "Role: UI Designer",
       "Project Type: 3D Narrative Game (Complete)",
@@ -1109,81 +1103,3 @@ export const digitalDrawings = [
   },
 ];
 
-export const socialMedia = [
-  {
-    id: "sds",
-    title: "Safe Dollar Studios",
-    desc: "Broken Bonds is a narrative-driven game where players step into the stitched shoes of a once-beloved teddy bear, torn from its rightful owner by a troubled brother and locked away in a room that feels more like a prison. I designed the assets and UI for this project.",
-    hasDetail: true,
-    image: SDSLogo,
-    links:{
-      social: "https://github.com/spacegirl298/nextgen_wealth_studio",
-    },
-   
-    detail:{
-    screenshots: [
-      { label: "Main Menu", image: BBComplete },
-      { label: "Controller UI", image: BBController },
-      { label: "Keyboard UI", image: BBKeyboard },
-      { label: "Broken Bonds Scene", image: BrokenBonds },
-    ],
-  }
-  },
-
-  {
-    id: "gwg",
-    title: "Games Week Geeks",
-    desc: "Colour Chase is a two-player arcade-style game featuring multiple mini-games within a single experience. I designed the entire user interface across all mini-games, using a cohesive pixel art aesthetic to unify the fast-paced, competitive gameplay.",
-    hasDetail: true,
-    image: GWGLogo,
-    links:{
-      social: "https://github.com/spacegirl298/nextgen_wealth_studio",
-    },
-    
-    detail:{
-    screenshots: [
-      { label: "Background", image: CCBg },
-      { label: "Key Controls", image: CCKeys },
-      { label: "Room Scene", image: CCRoom },
-      { label: "Game Logo", image: ColourChase },
-    ],
-  }
-  },
-  {
-    id: "jgf",
-    title: "Joburg Games Fest",
-    desc: "Boredom Buster is a game app designed for children to help them decide which games to play. I designed the UI, with a focus on making the interface both readable and intriguing for young audiences, ensuring an engaging and child-friendly experience.",
-    hasDetail: true,
-    image: JGFLogo,
-   links:{
-      social: "https://github.com/spacegirl298/nextgen_wealth_studio",
-    },
-    detail:{
-    screenshots: [
-      { label: "Activity Screen", image: BrbActivity },
-      { label: "Background", image: BrBBack },
-      { label: "Door Scene", image: BrbDoor },
-      { label: "Main Screen", image: BoredomBusters },
-    ],
-  }
-  },
-
-  {
-    id: "pms",
-    title: "Press Start Mzansi",
-    desc: "Boredom Buster is a game app designed for children to help them decide which games to play. I designed the UI, with a focus on making the interface both readable and intriguing for young audiences, ensuring an engaging and child-friendly experience.",
-    hasDetail: true,
-    image: PSMLogo,
-   links:{
-      social: "https://github.com/spacegirl298/nextgen_wealth_studio",
-    },
-    detail:{
-    screenshots: [
-      { label: "Activity Screen", image: BrbActivity },
-      { label: "Background", image: BrBBack },
-      { label: "Door Scene", image: BrbDoor },
-      { label: "Main Screen", image: BoredomBusters },
-    ],
-  }
-  },
-];
