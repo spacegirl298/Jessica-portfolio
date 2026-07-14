@@ -984,3 +984,56 @@
   line-height: 1.6;
   color: var(--text);
 }
+
+/* ── STICKY FOOTER WRAPPER ── */
+.social-page-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  justify-content: space-between;
+}
+
+/* ── UNDER CONSTRUCTION ── */
+.under-construction {
+  max-width: 480px;
+  margin: 40px auto 80px;
+  padding: 48px 32px;
+  border: 1px solid var(--border);
+  border-top: 2px solid var(--gold);
+  background: rgba(255, 255, 255, 0.02);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.under-construction-icon {
+  font-size: 1.8rem;
+  margin-bottom: 4px;
+  opacity: 0.85;
+}
+
+.under-construction-title {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 0;
+}
+
+.under-construction-text {
+  font-size: 0.85rem;
+  line-height: 1.7;
+  color: var(--text);
+  margin: 0;
+  max-width: 320px;
+}
+
+@media (max-width: 680px) {
+  .under-construction {
+    margin: 24px 20px 56px;
+    padding: 36px 24px;
+  }
+}

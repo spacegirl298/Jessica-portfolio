@@ -3,6 +3,9 @@ import Footer from "../components/Footer";
 import { gameUIs } from "../data/portfolioData";
 import "../styles/Portfolio.css";
 
+// Games whose detail pages aren't ready yet — show a placeholder instead
+const UNDER_CONSTRUCTION_IDS = ["colour-chase", "boredom-buster", "night-movers", "sirpenguin"];
+
 export default function GameDetailPage({ gameId, navigate }) {
   const gameui = gameUIs.find((g) => g.id === gameId);
 
@@ -44,7 +47,7 @@ export default function GameDetailPage({ gameId, navigate }) {
     if (!gameui || !gameui.detail) {
       return (
         <>
-          <button className="back-btn" onClick={() => navigate("portfolio", "gameUIs")}>
+          <button className="back-btn" onClick={() => navigate("portfolio", "gameui")}>
             ← Back to Games
           </button>
           <div className="page-hero"><h1>Not Found</h1></div>
@@ -52,7 +55,36 @@ export default function GameDetailPage({ gameId, navigate }) {
         </>
       );
     }
-  
+
+    if (UNDER_CONSTRUCTION_IDS.includes(gameui.id)) {
+      return (
+        <div className="social-page-wrapper">
+          <div>
+            <button className="back-btn" onClick={() => navigate("portfolio", "gameui")}>
+              ← Back to Games
+            </button>
+
+            <div className="page-hero">
+              <h1>{gameui.title.toUpperCase()}</h1>
+            </div>
+
+            <div className="under-construction">
+              <span className="under-construction-icon">🚧</span>
+              <p className="under-construction-title">Under Construction</p>
+              <p className="under-construction-text">
+                This project page is currently being built. Check back soon!
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <div className="divider" />
+            <Footer />
+          </div>
+        </div>
+      );
+    }
+
     const { detail } = gameui;
   
     const screenshotImages = (detail.screenshots || []).map((item, idx) => ({
@@ -76,7 +108,7 @@ export default function GameDetailPage({ gameId, navigate }) {
   
     return (
       <>
-        <button className="back-btn" onClick={() => navigate("portfolio", "gamui")}>
+        <button className="back-btn" onClick={() => navigate("portfolio", "gameui")}>
           ← Back to Games
         </button>
   
